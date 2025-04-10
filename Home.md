@@ -8,6 +8,8 @@ This NuGet package gives you the option to render an interactive map via [leafle
 
 ## What does this package _not_ do?
 
-This NuGet package does not include any template rendering, meaning it **does not** show a map to site visitors. It only focuses on the CMS editing experience.
+This NuGet package does not include any template rendering, meaning it <ins>does not</ins> show a map to your website visitors. It only focuses on the CMS editing experience.
 
 ## How does it work?
+
+describe flow here
