@@ -1,6 +1,6 @@
-# Welcome to the optimizely-maps-editor wiki!
+# Welcome to the Optimizely-PinPoint wiki!
 
-Follow the [Quick Start Guide](https://github.com/iKingCold/optimizely-maps-editor/wiki/Quick-Start-Guide) to get started.
+Follow the [Quick Start Guide](Quick-Start-Guide) to get started.
 
 ## What _is_ this?
 
